@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Home Dashboard - FastAPI AI Platform{% endblock %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2 class="text-info mb-0">Welcome, {{ username }}</h2>
+    <span class="badge bg-success">Authenticated Session</span>
+</div>
+<p class="text-secondary">Manage your audio, image, 2D/3D tensor processing, and Gemini LLM streams here.</p>
+<div class="row g-4 mt-2">
+    <div class="col-md-4">
+        <div class="card bg-dark border-secondary h-100">
+            <div class="card-body">
+                <h5 class="card-title text-info">Image & Tensor Lab</h5>
+                <p class="card-text small text-secondary">OpenCV, Pillow, PyTorch CNN & 2D/3D tensor transformations.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card bg-dark border-secondary h-100">
+            <div class="card-body">
+                <h5 class="card-title text-info">WAV & Audio Studio</h5>
+                <p class="card-text small text-secondary">Librosa, SoundFile, TorchAudio processing & media playback.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card bg-dark border-secondary h-100">
+            <div class="card-body">
+                <h5 class="card-title text-info">Gemini & Transformers</h5>
+                <p class="card-text small text-secondary">Real-time streaming LLM responses and text classification.</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

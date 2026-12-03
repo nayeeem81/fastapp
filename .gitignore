@@ -1,0 +1,40 @@
+# Secrets & Environment Variables (CRITICAL: Never push to GitHub)
+.env
+.env.*
+*.pem
+*.key
+secrets.json
+
+# Python Virtual Environments & Cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Local SQLite Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Internal Storage & Heavy ML Weights
+InternalStorage/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+*.wav
+*.mp4
+
+# IDEs & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

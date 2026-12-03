@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Register - FastAPI AI Platform{% endblock %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-5">
+        <div class="card bg-dark border-secondary shadow">
+            <div class="card-body p-4">
+                <h3 class="card-title text-center mb-4 text-info">Create Account</h3>
+                <div id="authAlert" class="alert d-none" role="alert"></div>
+                <form id="registerForm">
+                    <div class="mb-3">
+                        <label for="regEmail" class="form-label">Email address</label>
+                        <input type="email" class="form-control" id="regEmail" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="regUser" class="form-label">Username</label>
+                        <input type="text" class="form-control" id="regUser" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="regPass" class="form-label">Password</label>
+                        <input type="password" class="form-control" id="regPass" required>
+                    </div>
+                    <button type="submit" class="btn btn-info w-100 fw-semibold text-dark">Register</button>
+                </form>
+                <p class="text-center small mt-3 mb-0">
+                    Already have an account? <a href="/signin" class="text-info">Sign In</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

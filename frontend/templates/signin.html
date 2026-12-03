@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Sign In - FastAPI AI Platform{% endblock %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-5">
+        <div class="card bg-dark border-secondary shadow">
+            <div class="card-body p-4">
+                <h3 class="card-title text-center mb-4 text-info">Sign In</h3>
+                <div id="authAlert" class="alert d-none" role="alert"></div>
+                <form id="signinForm">
+                    <div class="mb-3">
+                        <label for="loginUser" class="form-label">Username</label>
+                        <input type="text" class="form-control" id="loginUser" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="loginPass" class="form-label">Password</label>
+                        <input type="password" class="form-control" id="loginPass" required>
+                    </div>
+                    <button type="submit" class="btn btn-info w-100 fw-semibold text-dark">Sign In</button>
+                </form>
+                <hr class="my-4 border-secondary">
+                <a href="/api/v1/auth/oauth/google" class="btn btn-outline-light w-100 mb-3">
+                    Continue with Google OAuth
+                </a>
+                <p class="text-center small mb-0">
+                    Don't have an account? <a href="/register" class="text-info">Register here</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
