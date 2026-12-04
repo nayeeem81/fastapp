@@ -1,0 +1,14 @@
+notepad .\powershell_scaffold_project.ps1
+Get-Item .\powershell_scaffold_project.ps1 | Select-Object Name, Length
+
+# Gemini Key: YOUR_GEMINI_API_KEY
+# GitHub Url: YOUR_GITHUB_REPO_URL	
+
+# New Project Creation
+# mkdir C:\VisualStudioPyProjects\{project_name}
+
+mkdir C:\VisualStudioPyProjects\fastapi-template-ai-app
+
+cd C:\VisualStudioPyProjects\fastapi-template-ai-app
+..\PowershellTemplate\powershell_scaffold_project.ps1
+
